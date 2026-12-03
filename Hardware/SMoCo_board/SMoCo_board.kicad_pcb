@@ -1173,6 +1173,17 @@
 			(uuid "c4466e09-49aa-4cab-b5ad-a494ab19201b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/XZxxxx45.step"
+			(offset
+				(xyz 0 0 0.9906)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
@@ -9849,7 +9860,7 @@
 			(uuid "14625322-d9bc-4339-b23e-88aaa3fd6f1f")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/dfund/Documents/GitHub/Smart_MoCo/Hardware/lib/VNH7040AYTR--3DModel-STEP-510211.STEP"
+		(model "${KIPRJMOD}/../lib/VNH7040AYTR--3DModel-STEP-510211.STEP"
 			(offset
 				(xyz 0 0 0)
 			)

@@ -527,7 +527,7 @@
       "netlist": "",
       "plot": "fabrication/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "SMoCo_board.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
